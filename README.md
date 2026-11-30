@@ -1,5 +1,7 @@
 # Codex Session Bar
 
+**项目已迁移到 [AI Session Bar](https://github.com/frankfoxy/ai-session-bar)。** 本仓库保留 0.8.0 及更早版本。从 0.8.1 起，新版在 [AI Session Bar 发布页](https://github.com/frankfoxy/ai-session-bar/releases/latest) 提供。旧版用户请从新发布页手动升级一次。
+
 **在 Windows 上统一查看和切换 Codex、Antigravity 和 Claude Desktop 的本地会话。**
 
 每个桌面窗口都有自己的悬浮条。看一眼就知道当前会话在运行、已完成，还是需要你回答。点击会话名称，打开可以跨应用搜索和切换的会话列表。
